@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LumiCart Neo - Toko Futuristik</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="grid-glow"></div>
+    <header class="site-header">
+      <div class="logo">LumiCart Neo</div>
+      <nav class="nav">
+        <a href="#katalog">Katalog</a>
+        <a href="#kelola">Kelola Produk</a>
+        <a href="#keranjang">Keranjang</a>
+        <a href="#checkout">Checkout</a>
+      </nav>
+      <button class="primary" id="ctaDemo">Mulai Belanja</button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <p class="tag">FUTURISTIC STORE</p>
+          <h1>Belanja cepat, rapi, dan bercahaya.</h1>
+          <p class="subtitle">
+            Demo web ecommerce futuristik untuk tugas sekolah. Lengkap dengan
+            CRUD produk, keranjang, dan invoice otomatis.
+          </p>
+          <div class="hero-actions">
+            <button class="secondary" id="scrollKatalog">Lihat Produk</button>
+            <button class="ghost" id="scrollKelola">Kelola Produk</button>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <span>12+</span>
+              <p>Produk siap jual</p>
+            </div>
+            <div>
+              <span>1 klik</span>
+              <p>Checkout invoice PDF</p>
+            </div>
+            <div>
+              <span>100%</span>
+              <p>Data tersimpan file</p>
+            </div>
+          </div>
+        </div>
+        <div class="hero-panel" data-reveal>
+          <h3>Panel Status</h3>
+          <p>Stock: stabil · Pengiriman: ekspres · Mode: aktif</p>
+          <div class="pulse"></div>
+        </div>
+      </section>
+
+      <section id="katalog" class="section">
+        <div class="section-header">
+          <h2>Katalog Produk</h2>
+          <p>Tambahkan ke keranjang dan checkout langsung.</p>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+      </section>
+
+      <section id="kelola" class="section">
+        <div class="section-header">
+          <h2>Kelola Produk (CRUD)</h2>
+          <p>Tambah, edit, atau hapus katalog produk.</p>
+        </div>
+        <div class="manage-grid">
+          <form id="productForm" class="card">
+            <h3 id="formTitle">Tambah Produk</h3>
+            <label>
+              Nama Produk
+              <input type="text" name="name" required />
+            </label>
+            <label>
+              Harga (Rp)
+              <input type="number" name="price" min="0" required />
+            </label>
+            <label>
+              Link Gambar (otomatis)
+              <select name="image" id="imageSelect"></select>
+            </label>
+            <label>
+              Deskripsi
+              <textarea name="description" rows="3" required></textarea>
+            </label>
+            <div class="form-actions">
+              <button type="submit" class="primary">Simpan</button>
+              <button type="button" class="ghost" id="resetForm">Reset</button>
+            </div>
+          </form>
+          <div class="card table-card">
+            <h3>Daftar Produk</h3>
+            <div class="table" id="productTable"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="keranjang" class="section">
+        <div class="section-header">
+          <h2>Keranjang</h2>
+          <p>Atur jumlah item yang akan di-checkout.</p>
+        </div>
+        <div class="cart-grid" id="cartGrid"></div>
+      </section>
+
+      <section id="checkout" class="section checkout">
+        <div>
+          <h2>Checkout & Invoice</h2>
+          <p>
+            Klik tombol untuk mengunduh invoice PDF otomatis dan mengosongkan
+            keranjang.
+          </p>
+        </div>
+        <div class="checkout-panel">
+          <div>
+            <span>Total Belanja</span>
+            <h3 id="cartTotal">Rp 0</h3>
+          </div>
+          <button class="primary" id="checkoutBtn">Checkout & Download</button>
+          <button class="ghost" id="clearCart">Bersihkan Keranjang</button>
+          <p class="note" id="checkoutNote"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Demo futuristik ecommerce - tugas sekolah.</p>
+      <span id="year"></span>
+    </footer>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

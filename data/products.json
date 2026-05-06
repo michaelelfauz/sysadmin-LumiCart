@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Backpack Neon",
+    "price": 299000,
+    "image": "/static/img/produk-backpack.svg",
+    "description": "Ransel ringan dengan aksen neon dan ruang laptop."
+  },
+  {
+    "id": 2,
+    "name": "Botol Energi",
+    "price": 119000,
+    "image": "/static/img/produk-botol.svg",
+    "description": "Botol insulated 500ml, warna gradien futuristik."
+  },
+  {
+    "id": 3,
+    "name": "Notebook Holo",
+    "price": 89000,
+    "image": "/static/img/produk-notebook.svg",
+    "description": "Notebook set 3 ukuran dengan cover hologram."
+  },
+  {
+    "id": 4,
+    "name": "Organizer Grid",
+    "price": 149000,
+    "image": "/static/img/produk-organizer.svg",
+    "description": "Organizer meja dengan slot modular dan tray magnet."
+  }
+]
